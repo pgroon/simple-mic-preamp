@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "preamp-parts")(type "KiCad")(uri "${KIPRJMOD}/parts/preamp-parts.pretty")(options "")(descr ""))
+)
